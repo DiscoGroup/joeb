@@ -1,0 +1,10 @@
+/*
+  Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; font-src 'self'; img-src 'self' data:; frame-src https://www.youtube-nocookie.com; child-src https://www.youtube-nocookie.com; media-src 'none'; object-src 'none'; worker-src 'none'; manifest-src 'self'; connect-src 'self' https://formspree.io https://cloudflareinsights.com; frame-ancestors 'none'; form-action 'self' https://formspree.io; base-uri 'self'; upgrade-insecure-requests
+  Cross-Origin-Opener-Policy: same-origin
+  Cross-Origin-Resource-Policy: same-origin
+  Permissions-Policy: accelerometer=(self "https://www.youtube-nocookie.com"), ambient-light-sensor=(), autoplay=(self "https://www.youtube-nocookie.com"), battery=(), camera=(), clipboard-write=(), display-capture=(), document-domain=(), encrypted-media=(self "https://www.youtube-nocookie.com"), fullscreen=(self "https://www.youtube-nocookie.com"), geolocation=(), gyroscope=(self "https://www.youtube-nocookie.com"), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self "https://www.youtube-nocookie.com"), publickey-credentials-get=(), screen-wake-lock=(), serial=(), usb=(), web-share=(), xr-spatial-tracking=()
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  X-Permitted-Cross-Domain-Policies: none

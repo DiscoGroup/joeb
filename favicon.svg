@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1835"/>
+      <stop offset="100%" stop-color="#04080f"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" ry="96" fill="url(#bg)"/>
+  <!-- Speaker box + horn, filled white -->
+  <path d="M 110,206 L 195,206 L 270,156 L 270,356 L 195,306 L 110,306 Z" fill="white"/>
+  <!-- Sound waves — arcs share center ~(225,256), brand blue -->
+  <path d="M 286,205 A 80,80 0 0 1 286,307"  fill="none" stroke="#2d9cdb" stroke-width="32" stroke-linecap="round"/>
+  <path d="M 325,172 A 130,130 0 0 1 325,340" fill="none" stroke="#2d9cdb" stroke-width="32" stroke-linecap="round"/>
+  <path d="M 359,144 A 175,175 0 0 1 359,368" fill="none" stroke="#2d9cdb" stroke-width="32" stroke-linecap="round"/>
+</svg>
